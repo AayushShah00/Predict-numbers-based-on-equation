@@ -1,6 +1,6 @@
 Simple PyTorch Linear Regression Model
 
-This repository contains a single Python script (linear_regression.py - assuming the user saves the code as this) that implements a fundamental machine learning model: Linear Regression, built from scratch using the PyTorch library.
+This repository contains a single Python script  that implements a fundamental machine learning model: Linear Regression, built from scratch using the PyTorch library.
 
 The purpose of this script is to demonstrate the core components of a typical deep learning workflow:
 
